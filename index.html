@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0b0d">
+<title>CASH GRABS — One platform. Endless possibilities.</title>
+<style>
+:root{--bg:#0b0b0d;--panel:#151518;--panel2:#1d1d22;--gold:#f5bd42;--gold2:#ffe09a;--text:#f6f4ef;--muted:#aaa7a0;--line:#2b2a2d;--green:#7ee0a1}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}.topbar{height:68px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;border-bottom:1px solid var(--line);position:sticky;top:0;background:#0b0b0deF;backdrop-filter:blur(14px);z-index:5}.brand{font-size:22px;font-weight:900;letter-spacing:1px}.brand span{color:var(--gold)}.top-actions{display:flex;gap:10px;align-items:center}.pill,.btn{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:10px 15px;border-radius:12px}.btn.gold{background:var(--gold);border-color:var(--gold);color:#17120a;font-weight:800}.btn:hover,.pill:hover{filter:brightness(1.13)}.layout{display:grid;grid-template-columns:220px minmax(0,1fr);max-width:1440px;margin:auto;min-height:calc(100vh - 68px)}aside{padding:26px 16px;border-right:1px solid var(--line)}.nav-label{font-size:11px;color:var(--muted);letter-spacing:1.5px;margin:15px 12px 8px}.nav button{display:flex;width:100%;gap:12px;align-items:center;text-align:left;padding:12px;border:0;border-radius:11px;background:transparent;color:#d5d2cc;margin:3px 0}.nav button.active,.nav button:hover{background:#292319;color:var(--gold)}main{padding:30px 4%;min-width:0}.hero{background:linear-gradient(115deg,#292012,#151515 60%,#24201a);border:1px solid #4b3a1c;border-radius:22px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:20px;overflow:hidden}.hero h1{font-size:clamp(30px,5vw,54px);line-height:1.02;margin:10px 0}.hero p{color:#c9c2b4;max-width:520px;line-height:1.6}.eyebrow{color:var(--gold);font-weight:800;font-size:12px;letter-spacing:2px}.hero-art{font-size:100px;filter:drop-shadow(0 12px 24px #0008)}.section-head{display:flex;justify-content:space-between;align-items:center;margin:30px 0 15px;gap:12px}.section-head h2{font-size:21px;margin:0}.muted{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:17px;min-width:0}.card-icon{width:48px;height:48px;display:grid;place-items:center;background:#2b2417;border-radius:14px;font-size:24px;margin-bottom:13px}.card h3{margin:0 0 7px;font-size:16px}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}.card-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:8px}.price{color:var(--gold);font-weight:800}.small{padding:8px 11px;font-size:12px}.page{display:none}.page.active{display:block}.page-title{font-size:30px;margin:4px 0 8px}.page-intro{color:var(--muted);margin:0 0 22px}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.field{background:#111114;color:var(--text);border:1px solid var(--line);border-radius:11px;padding:12px;width:100%;outline:none}.field:focus{border-color:var(--gold)}.toolbar .field{max-width:300px}.empty{padding:35px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:15px}.post{margin-bottom:13px}.post-top{display:flex;justify-content:space-between;gap:10px}.post-meta{font-size:12px;color:var(--muted);margin:5px 0 12px}.post-actions{display:flex;gap:8px;margin-top:13px}.post-actions button{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:9px;padding:7px 10px}.form-card{max-width:600px}.form-card label{display:block;font-size:13px;color:var(--muted);margin:13px 0 6px}.form-card textarea{min-height:100px;resize:vertical}.notice{background:#211c12;border:1px solid #57431e;color:#e9d39f;padding:12px;border-radius:12px;font-size:13px;line-height:1.5;margin:16px 0}.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stat strong{font-size:25px;color:var(--gold);display:block;margin-top:7px}.footer{border-top:1px solid var(--line);padding:25px 5%;color:var(--muted);font-size:12px;text-align:center}.mobile-nav{display:none}.modal-backdrop{position:fixed;inset:0;background:#000b;display:none;align-items:center;justify-content:center;padding:18px;z-index:10}.modal-backdrop.show{display:flex}.modal{width:min(430px,100%);background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}.modal h2{margin-top:0}.modal .field{margin:7px 0}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#f5bd42;color:#17120a;font-weight:700;padding:12px 18px;border-radius:12px;display:none;z-index:20;box-shadow:0 8px 30px #0008}.toast.show{display:block}
+@media(max-width:850px){.layout{grid-template-columns:1fr}aside{display:none}main{padding:22px 5% 90px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:25px}.hero-art{font-size:75px}.mobile-nav{display:flex;position:fixed;bottom:0;left:0;right:0;background:#111114;border-top:1px solid var(--line);z-index:6;justify-content:space-around;padding:8px 3px calc(8px + env(safe-area-inset-bottom))}.mobile-nav button{background:none;border:0;color:var(--muted);font-size:11px;display:grid;gap:3px;justify-items:center}.mobile-nav button.active{color:var(--gold)}.mobile-nav span{font-size:19px}.topbar{padding:0 4%}}@media(max-width:480px){.cards{grid-template-columns:1fr}.hero-art{display:none}.hero h1{font-size:35px}.top-actions .pill{display:none}.stat-grid{grid-template-columns:1fr}.section-head{align-items:flex-start}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">CASH <span>GRABS</span></div>
+  <div class="top-actions"><span class="pill" id="userLabel">Guest account</span><button class="btn gold" onclick="openLogin()">Sign in</button></div>
+</header>
+<div class="layout">
+<aside>
+  <div class="nav-label">WORKSPACE</div><nav class="nav" id="sideNav">
+    <button class="active" data-page="home">🏠 <span>Overview</span></button>
+    <button data-page="shop">🛍️ <span>Online shop</span></button>
+    <button data-page="games">🎮 <span>Gaming</span></button>
+    <button data-page="business">💼 <span>Business hub</span></button>
+    <button data-page="community">👥 <span>Community</span></button>
+    <button data-page="admin">⚙️ <span>Admin dashboard</span></button>
+  </nav>
+  <div class="nav-label">ACCOUNT</div><nav class="nav"><button onclick="openLogin()">🔐 <span>Sign in / Register</span></button><button onclick="showToast('Your cart has '+cart.length+' item(s).')">🛒 <span>My cart (<b id="cartCount">0</b>)</span></button></nav>
+</aside>
+<main>
+<section class="page active" id="home">
+  <div class="hero"><div><div class="eyebrow">WELCOME TO YOUR NEXT BIG THING</div><h1>One platform.<br><span style="color:var(--gold)">Endless possibilities.</span></h1><p>Discover products, explore games, promote your business and connect with a growing community — all in one place.</p><button class="btn gold" onclick="go('shop')">Explore the shop →</button></div><div class="hero-art">✦</div></div>
+  <div class="section-head"><h2>Explore CASH GRABS</h2><span class="muted">Your digital hub</span></div>
+  <div class="cards">
+    <article class="card"><div class="card-icon">🛍️</div><h3>Online shop</h3><p>Browse featured products and add items to your cart.</p><div class="card-bottom"><span class="price">Shop now</span><button class="btn small" onclick="go('shop')">Open →</button></div></article>
+    <article class="card"><div class="card-icon">🎮</div><h3>Gaming zone</h3><p>Discover game features, challenges and player updates.</p><div class="card-bottom"><span class="price">Play zone</span><button class="btn small" onclick="go('games')">Open →</button></div></article>
+    <article class="card"><div class="card-icon">📣</div><h3>Business hub</h3><p>Showcase your brand, services and announcements.</p><div class="card-bottom"><span class="price">Promote</span><button class="btn small" onclick="go('business')">Open →</button></div></article>
+  </div>
+  <div class="section-head"><h2>Community highlights</h2><button class="btn small" onclick="go('community')">View posts →</button></div>
+  <div id="homePosts"></div>
+</section>
+<section class="page" id="shop">
+  <h1 class="page-title">Online shop</h1><p class="page-intro">Browse the demo catalogue and add products to your cart.</p>
+  <div class="toolbar"><input class="field" id="shopSearch" placeholder="Search products..." oninput="renderShop()"><button class="btn" onclick="showCart()">🛒 Cart (<span id="cartCount2">0</span>)</button></div>
+  <div class="cards" id="shopGrid"></div>
+</section>
+<section class="page" id="games">
+  <h1 class="page-title">Gaming zone</h1><p class="page-intro">A home for players, game news and friendly challenges.</p>
+  <div class="notice">Game listings are showcase cards in this starter version. Online multiplayer, player accounts and real rewards need a secure game server and further development.</div>
+  <div class="cards">
+    <article class="card"><div class="card-icon">⚔️</div><h3>Action arena</h3><p>Fast-paced action game concept. Challenge your skills and aim for a new personal best.</p><div class="card-bottom"><span class="price">Coming soon</span><button class="btn small" onclick="showToast('Action Arena is coming soon!')">Details</button></div></article>
+    <article class="card"><div class="card-icon">🏎️</div><h3>Speed racers</h3><p>A racing experience concept for competitive players.</p><div class="card-bottom"><span class="price">Coming soon</span><button class="btn small" onclick="showToast('Speed Racers is coming soon!')">Details</button></div></article>
+    <article class="card"><div class="card-icon">🧩</div><h3>Brain challenge</h3><p>Quick puzzles and brain-teasing challenges.</p><div class="card-bottom"><span class="price">Coming soon</span><button class="btn small" onclick="showToast('Brain Challenge is coming soon!')">Details</button></div></article>
+  </div>
+</section>
+<section class="page" id="business">
+  <h1 class="page-title">Business hub</h1><p class="page-intro">Give your business a place to introduce itself.</p>
+  <div class="card form-card"><h3>Submit a business listing</h3><p>Use this demo form to prepare a listing. It stays in this browser only.</p><label>Business name</label><input class="field" id="bizName" placeholder="Your business name"><label>What do you offer?</label><textarea class="field" id="bizDesc" placeholder="Describe your products or services..."></textarea><label>Contact (optional)</label><input class="field" id="bizContact" placeholder="Phone, email or social handle"><div style="margin-top:14px"><button class="btn gold" onclick="submitBusiness()">Submit listing</button></div></div>
+  <div class="section-head"><h2>Featured businesses</h2></div><div class="cards" id="businessGrid"><div class="card"><div class="card-icon">✨</div><h3>Your business here</h3><p>Submit a listing to add your business to this demo page.</p></div></div>
+</section>
+<section class="page" id="community">
+  <h1 class="page-title">Community</h1><p class="page-intro">Share updates and see what's happening.</p>
+  <div class="card form-card"><h3>Create a post</h3><textarea class="field" id="postText" placeholder="What's happening?"></textarea><div class="card-bottom"><span class="muted">Be respectful and kind.</span><button class="btn gold" onclick="addPost()">Publish post</button></div></div>
+  <div class="section-head"><h2>Recent posts</h2></div><div id="posts"></div>
+</section>
+<section class="page" id="admin">
+  <h1 class="page-title">Admin dashboard</h1><p class="page-intro">A preview of the website management area.</p>
+  <div class="notice">This is a front-end demo dashboard, not a secure admin system. Before launch, add real authentication, database permissions and server-side validation. Never put admin passwords or secret keys in this HTML file.</div>
+  <div class="stat-grid"><div class="card stat"><span class="muted">Products</span><strong id="statProducts">4</strong></div><div class="card stat"><span class="muted">Community posts</span><strong id="statPosts">2</strong></div><div class="card stat"><span class="muted">Cart items</span><strong id="statCart">0</strong></div></div>
+  <div class="section-head"><h2>Quick management</h2></div><div class="cards"><div class="card"><div class="card-icon">📦</div><h3>Products</h3><p>Manage the demo product catalogue in the website code.</p></div><div class="card"><div class="card-icon">📝</div><h3>Moderation</h3><p>Review community submissions before publishing in a live version.</p></div><div class="card"><div class="card-icon">🔒</div><h3>Security</h3><p>Connect a secure backend before handling real user accounts or payments.</p></div></div>
+</section>
+</main>
+</div>
+<nav class="mobile-nav" id="mobileNav"><button class="active" data-page="home"><span>🏠</span>Home</button><button data-page="shop"><span>🛍️</span>Shop</button><button data-page="games"><span>🎮</span>Games</button><button data-page="business"><span>💼</span>Business</button><button data-page="community"><span>👥</span>Social</button><button data-page="admin"><span>⚙️</span>Admin</button></nav>
+<footer class="footer">© <span id="year"></span> CASH GRABS · Built for ideas, business and community.</footer>
+<div class="modal-backdrop" id="loginModal" onclick="if(event.target===this)closeLogin()"><div class="modal"><div style="display:flex;justify-content:space-between;align-items:center"><h2>Welcome to CASH GRABS</h2><button class="pill" onclick="closeLogin()">✕</button></div><p class="muted">Choose a demo sign-in option.</p><input class="field" id="displayName" placeholder="Enter your display name"><button class="btn gold" style="width:100%;margin-top:10px" onclick="guestLogin()">Continue as guest</button><button class="btn" style="width:100%;margin-top:9px" onclick="showToast('Google sign-in needs OAuth setup in a live version.')">Continue with Google</button><div class="notice">Google sign-in is a placeholder until real Google OAuth is connected. This demo does not collect or send passwords.</div></div></div>
+<div class="modal-backdrop" id="cartModal" onclick="if(event.target===this)closeCart()"><div class="modal"><div style="display:flex;justify-content:space-between;align-items:center"><h2>Your cart</h2><button class="pill" onclick="closeCart()">✕</button></div><div id="cartItems"></div><div class="card-bottom"><strong>Total: <span class="price" id="cartTotal">₦0</span></strong><button class="btn gold" onclick="checkout()">Continue</button></div><p class="muted" style="font-size:12px">Demo cart only. No payment is collected.</p></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const products=[
+ {id:1,name:"CASH GRABS T-shirt",price:12000,icon:"👕",desc:"A clean branded everyday T-shirt."},
+ {id:2,name:"Premium Cap",price:6500,icon:"🧢",desc:"A simple cap for your everyday look."},
+ {id:3,name:"Wireless Earbuds",price:18000,icon:"🎧",desc:"Enjoy music and audio on the go."},
+ {id:4,name:"Phone Stand",price:4500,icon:"📱",desc:"A handy stand for your desk."}
+];
+let cart=[];let posts=[
+ {name:"CASH GRABS",time:"Welcome post",text:"Welcome to the CASH GRABS community! Share ideas, discover businesses and enjoy the platform."},
+ {name:"CASH GRABS",time:"Community update",text:"The community space is open. Keep it friendly, helpful and respectful."}
+];
+let businesses=[];
+function money(n){return "₦"+n.toLocaleString("en-NG")}
+function go(page){document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id===page));document.querySelectorAll("[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===page));window.scrollTo({top:0,behavior:"smooth"});if(page==="admin")updateStats()}
+document.querySelectorAll("[data-page]").forEach(b=>b.addEventListener("click",()=>go(b.dataset.page)));
+function renderShop(){let q=(document.getElementById("shopSearch")?.value||"").toLowerCase();let list=products.filter(p=>p.name.toLowerCase().includes(q));document.getElementById("shopGrid").innerHTML=list.map(p=>`<article class="card"><div class="card-icon">${p.icon}</div><h3>${p.name}</h3><p>${p.desc}</p><div class="card-bottom"><span class="price">${money(p.price)}</span><button class="btn gold small" onclick="addCart(${p.id})">Add to cart</button></div></article>`).join("")||'<div class="empty">No products found.</div>'}
+function addCart(id){cart.push(products.find(p=>p.id===id));updateCart();showToast("Added to your cart")}
+function updateCart(){document.getElementById("cartCount").textContent=cart.length;document.getElementById("cartCount2").textContent=cart.length;document.getElementById("statCart").textContent=cart.length}
+function showCart(){document.getElementById("cartItems").innerHTML=cart.length?cart.map((p,i)=>`<div class="card-bottom" style="border-bottom:1px solid var(--line);padding:10px 0"><span>${p.icon} ${p.name}</span><span class="price">${money(p.price)} <button class="pill small" onclick="removeCart(${i})">Remove</button></span></div>`).join(""):'<div class="empty">Your cart is empty.</div>';document.getElementById("cartTotal").textContent=money(cart.reduce((s,p)=>s+p.price,0));document.getElementById("cartModal").classList.add("show")}
+function closeCart(){document.getElementById("cartModal").classList.remove("show")}
+function removeCart(i){cart.splice(i,1);updateCart();showCart()}
+function checkout(){showToast("Checkout is a demo. No payment was made.");closeCart()}
+function renderPosts(){let html=posts.slice().reverse().map(p=>`<article class="card post"><div class="post-top"><strong>${escapeHtml(p.name)}</strong><span class="muted">✦</span></div><div class="post-meta">${escapeHtml(p.time)}</div><p>${escapeHtml(p.text)}</p><div class="post-actions"><button onclick="showToast('Thanks for supporting the community!')">♡ Like</button><button onclick="showToast('Comments will be available in a future update.')">Comment</button></div></article>`).join("");document.getElementById("posts").innerHTML=html||'<div class="empty">No posts yet. Be the first to post.</div>';document.getElementById("homePosts").innerHTML=posts.slice(-1).map(p=>`<article class="card"><strong>${escapeHtml(p.name)}</strong><p style="margin-top:8px">${escapeHtml(p.text)}</p></article>`).join("");document.getElementById("statPosts").textContent=posts.length}
+function addPost(){let text=document.getElementById("postText").value.trim();if(!text)return showToast("Write something first.");posts.push({name:localStorage.getItem("cgName")||"Guest",time:"Just now",text});document.getElementById("postText").value="";renderPosts();showToast("Your post was published on this demo.")}
+function submitBusiness(){let name=document.getElementById("bizName").value.trim(),desc=document.getElementById("bizDesc").value.trim(),contact=document.getElementById("bizContact").value.trim();if(!name||!desc)return showToast("Add a business name and description.");businesses.push({name,desc,contact});document.getElementById("businessGrid").innerHTML=businesses.map(b=>`<article class="card"><div class="card-icon">🏪</div><h3>${escapeHtml(b.name)}</h3><p>${escapeHtml(b.desc)}</p><div class="card-bottom"><span class="muted">${escapeHtml(b.contact||"Contact not supplied")}</span><span class="price">New listing</span></div></article>`).join("");showToast("Business listing added to this demo.");}
+function openLogin(){document.getElementById("loginModal").classList.add("show")}
+function closeLogin(){document.getElementById("loginModal").classList.remove("show")}
+function guestLogin(){let n=document.getElementById("displayName").value.trim()||"Guest";localStorage.setItem("cgName",n);document.getElementById("userLabel").textContent=n;document.querySelector(".top-actions .btn").textContent="Account";closeLogin();showToast("Welcome, "+n+"!")}
+function updateStats(){document.getElementById("statProducts").textContent=products.length;document.getElementById("statCart").textContent=cart.length}
+function showToast(msg){let t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.classList.remove("show"),2600)}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+document.getElementById("year").textContent=new Date().getFullYear();
+let saved=localStorage.getItem("cgName");if(saved){document.getElementById("userLabel").textContent=saved;document.querySelector(".top-actions .btn").textContent="Account"}
+renderShop();renderPosts();updateCart();
+</script>
+</body>
+</html>
